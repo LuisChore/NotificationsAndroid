@@ -1,0 +1,42 @@
+# Based on https://github.com/github/gitignore/blob/main/Android.gitignore
+
+# Gradle / Kotlin build caches
+.gradle/
+build/
+.kotlin/
+
+# Local configuration (SDK path, machine-specific)
+local.properties
+
+# Android Studio / IntelliJ IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Android Studio generated files
+captures/
+.externalNativeBuild/
+.cxx/
+output-metadata.json
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Logs and profiling
+*.log
+*.hprof
+
+# Signing keys (never commit these)
+*.jks
+*.keystore
+
+# Google Services (API keys / Firebase config)
+google-services.json
+
+# OS files
+.DS_Store
+Thumbs.db
